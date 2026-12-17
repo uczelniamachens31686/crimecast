@@ -1,0 +1,17 @@
+CrimeCast - model.pkl
+
+Model to Random Forest zwraca numer kategorii:
+0 - Crimes against Persons
+1 - Crimes against Public Order
+2 - Fraud and White-Collar Crimes
+3 - Other Crimes
+4 - Property Crimes
+5 - Violent Crimes
+
+Hiperparametry wybraliśmy przez GridSearchCV. Sprawdziliśmy 16 kombinacji walidacją krzyżową na 3 częściach
+zbioru uczącego:
+- n_estimators = 100 - liczba drzew (sprawdzaliśmy 100 i 300),
+- max_depth = 20 - maksymalna głębokość drzewa (bez limitu i 20),
+- min_samples_leaf = 3 - minimalna liczba zgłoszeń w liściu (1 i 3),
+- max_features = sqrt - ile cech drzewo sprawdza przy podziale, tu pierwiastek z liczby cech (sqrt i 30 %).
+
